@@ -1,10 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
-	xmlns:ads="http://schemas.android.com/apk/res-auto"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
-	android:orientation="vertical"
 	android:padding="10dp"
 	android:gravity="center"
 	android:background="@drawable/bg">
@@ -31,7 +29,7 @@
 			android:textColor="#369477"
 			android:hint="Enter"
 			android:gravity="center"
-			android:textSize="40dp"/>
+			android:textSize="40sp"/>
 
 		<View
 			android:layout_width="match_parent"
@@ -43,7 +41,7 @@
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:layout_below="@id/userEditTextID"
-			android:layout_centerInParent="true"
+			android:layout_centerHorizontal="true"
 			android:layout_marginTop="10dp"
 			android:id="@+id/mainRelativeLayout2">
 
@@ -51,9 +49,7 @@
 				android:id="@+id/userCoinID"
 				android:layout_width="wrap_content"
 				android:layout_height="40dp"
-				android:layout_weight="1"
-				android:textSize="15dp"
-				android:layout_gravity="center"
+				android:textSize="15sp"
 				android:textStyle="bold"
 				android:textColor="#369477"
 				android:hint="Select Coin"
@@ -67,8 +63,8 @@
 				android:layout_width="40dp"
 				android:layout_height="40dp"
 				android:text="→"
-				android:textSize="20dp"
-				android:layout_toRightOf="@id/userCoinID"
+				android:textSize="20sp"
+				android:layout_toEndOf="@id/userCoinID"
 				android:gravity="center"
 				android:textStyle="bold"
 				android:textColor="#369477"/>
@@ -78,9 +74,8 @@
 				android:layout_width="wrap_content"
 				android:layout_height="40dp"
 				android:text="BDT ৳"
-				android:layout_toRightOf="@id/directionID"
-				android:textSize="15dp"
-				android:layout_gravity="center"
+				android:layout_toEndOf="@id/directionID"
+				android:textSize="15sp"
 				android:gravity="center"
 				android:textStyle="bold"
 				android:textColor="#369477"
@@ -101,7 +96,7 @@
 			android:layout_height="wrap_content"
 			android:textAppearance="?android:attr/textAppearanceLarge"
 			android:layout_below="@id/mainView1"
-			android:gravity="right"
+			android:gravity="end"
 			android:hint="00.00"
 			android:textSize="40sp"
 			android:textColor="#369477"
@@ -113,7 +108,7 @@
 		android:layout_width="match_parent"
 		android:layout_height="1dp"
 		android:layout_below="@id/mainRelativeLayout1"
-		android:id="@+id/mainView1"
+		android:id="@+id/mainView2"
 		android:background="#369477"/>
 
 	<TextView
@@ -124,8 +119,8 @@
 		android:layout_marginBottom="15dp"
 		android:textColor="#369477"
 		android:textSize="10sp"
-		android:layout_below="@id/mainView1"
-		android:layout_centerInParent="true"/>
+		android:layout_below="@id/mainView2"
+		android:layout_centerHorizontal="true"/>
 
 </RelativeLayout>
 

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/coin00" android:title="Australian Dollar"/>
+    <item android:id="@+id/coin01" android:title="Argentine Peso"/>
+    <item android:id="@+id/coin02" android:title="Afghan Afghani"/>
+    <item android:id="@+id/coin03" android:title="Brazilian Real"/>
+    <item android:id="@+id/coin04" android:title="Bahraini Dinar"/>
+    <item android:id="@+id/coin05" android:title="Canadian Dollar"/>
+    <item android:id="@+id/coin06" android:title="Chilean Peso"/>
+    <item android:id="@+id/coin07" android:title="Cuban Peso"/>
+    <item android:id="@+id/coin08" android:title="Croatian Kuna"/>
+    <item android:id="@+id/coin09" android:title="Colombian Peso"/>
+    <item android:id="@+id/coin10" android:title="CFA Franc"/>
+    <item android:id="@+id/coin11" android:title="Danish Krone"/>
+    <item android:id="@+id/coin12" android:title="Euro"/>
+    <item android:id="@+id/coin13" android:title="Egyptian Pound"/>
+    <item android:id="@+id/coin14" android:title="Fijian Dollar"/>
+    <item android:id="@+id/coin15" android:title="Gambian Dalasi"/>
+    <item android:id="@+id/coin16" android:title="Hong Kong Dollar"/>
+    <item android:id="@+id/coin17" android:title="Hungarian Forint"/>
+    <item android:id="@+id/coin18" android:title="Indian Rupee"/>
+    <item android:id="@+id/coin19" android:title="Iranian Rial"/>
+    <item android:id="@+id/coin20" android:title="Iraqi Dinar"/>
+    <item android:id="@+id/coin21" android:title="Israeli New Shekel"/>
+    <item android:id="@+id/coin22" android:title="Japanese Yen"/>
+    <item android:id="@+id/coin23" android:title="Kuwaiti Dinar"/>
+    <item android:id="@+id/coin24" android:title="Kenyan Shilling"/>
+    <item android:id="@+id/coin25" android:title="Lebanese Pound"/>
+    <item android:id="@+id/coin26" android:title="Libyan Dinar"/>
+    <item android:id="@+id/coin27" android:title="Maldivian Rufiyaa"/>
+    <item android:id="@+id/coin28" android:title="Malaysian Ringgit"/>
+    <item android:id="@+id/coin29" android:title="Mexican Peso"/>
+    <item android:id="@+id/coin30" android:title="Myanmar Kyat"/>
+    <item android:id="@+id/coin31" android:title="Netherlands Antillean Guilder"/>
+    <item android:id="@+id/coin32" android:title="New Zealand Dollar"/>
+    <item android:id="@+id/coin33" android:title="Norwegian Krone"/>
+    <item android:id="@+id/coin34" android:title="Nepalese Rupee"/>
+    <item android:id="@+id/coin35" android:title="Omani Rial"/>
+    <item android:id="@+id/coin36" android:title="Pakistani Rupee"/>
+    <item android:id="@+id/coin37" android:title="Pound Sterling"/>
+    <item android:id="@+id/coin38" android:title="Panamanian Balboa"/>
+    <item android:id="@+id/coin39" android:title="Paraguayan Guarani"/>
+    <item android:id="@+id/coin40" android:title="Polish Złoty"/>
+    <item android:id="@+id/coin41" android:title="Qatari Rial"/>
+    <item android:id="@+id/coin42" android:title="Russian Ruble"/>
+    <item android:id="@+id/coin43" android:title="South African Rand"/>
+    <item android:id="@+id/coin44" android:title="Saudi Riyal"/>
+    <item android:id="@+id/coin45" android:title="Singapore Dollar"/>
+    <item android:id="@+id/coin46" android:title="South Korean Won"/>
+    <item android:id="@+id/coin47" android:title="Swedish Krona"/>
+    <item android:id="@+id/coin48" android:title="Serbian Dinar"/>
+    <item android:id="@+id/coin49" android:title="Somali Shilling"/>
+    <item android:id="@+id/coin50" android:title="Sri Lankan Rupee"/>
+    <item android:id="@+id/coin51" android:title="Swiss Franc"/>
+    <item android:id="@+id/coin52" android:title="Tunisian Dinar"/>
+    <item android:id="@+id/coin53" android:title="Turkish Lira"/>
+    <item android:id="@+id/coin54" android:title="US Dollar"/>
+    <item android:id="@+id/coin55" android:title="UAE Dirham"/>
+    <item android:id="@+id/coin56" android:title="Ugandan Shilling"/>
+    <item android:id="@+id/coin57" android:title="Vietnamese Dong"/>
+</menu>
